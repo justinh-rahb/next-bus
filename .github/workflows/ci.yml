@@ -24,6 +24,15 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: docker build -t next-bus .
+      - name: Verify patched OpenSSL packages
+        run: |
+          docker run --rm --entrypoint sh next-bus -ec '
+            for package in libssl3t64 openssl openssl-provider-legacy; do
+              version=$(dpkg-query -W -f="\${Version}" "$package")
+              printf "%s %s\n" "$package" "$version"
+              dpkg --compare-versions "$version" ge 3.5.10-1~deb13u1
+            done
+          '
       # Start the image against the test schedule, so a base image or dependency bump that
       # builds but doesn't run is caught before Dependabot auto-merges it.
       - name: Smoke test the image

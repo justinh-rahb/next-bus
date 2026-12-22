@@ -96,3 +96,8 @@ The image includes a `HEALTHCHECK` against `/healthz`. In Coolify, use the **Doc
 ## License
 
 [MIT](LICENSE)
+
+
+## Contributing and security
+
+See the [contribution guide](.github/CONTRIBUTING.md), [code of conduct](.github/CODE_OF_CONDUCT.md), and [security policy](.github/SECURITY.md). Use issues for bugs and feature requests; report vulnerabilities privately.

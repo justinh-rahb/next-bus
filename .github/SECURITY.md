@@ -1,26 +1,9 @@
-# Security Policy
+# Security policy
 
-## Supported Versions
+Security fixes target the current version on `main`. Older snapshots do not have a separate maintenance branch.
 
-We are committed to providing security updates for the current version of our project. 
+## Report a vulnerability
 
-| Version | Supported          |
-| ------- | ------------------ |
-| current | :white_check_mark: |
+Please report vulnerabilities privately. If GitHub private vulnerability reporting is available, use [Report a vulnerability](https://github.com/justinh-rahb/next-bus/security/advisories/new). Otherwise, use the [Cornerstone contact form](https://www.cornerstone.inc/contact) and ask for a private security reporting channel for Next Bus. Keep the initial contact free of sensitive details.
 
-## Reporting a Vulnerability
-
-If you believe you have found a security vulnerability in our project, we encourage you to report it to us. There are two ways to report a vulnerability:
-
-1. **GitHub**: Create a new issue in our GitHub repository, providing as much information as possible about the vulnerability. You can also use the new private disclosure option if appropriate.
-
-2. **Contact Form**: Visit our website at https://www.rahb.ca/contact and fill out the contact form, selecting "Security Vulnerability" as the subject. Provide as much information as possible about the vulnerability.
-
-Once a vulnerability report is received, our team will review and assess it. We will strive to keep you informed about the progress of your report, and you can generally expect an initial response within 48 hours. 
-
-After our evaluation, we may:
-- Accept the vulnerability report and work on a fix.
-- Request more information or clarification about the vulnerability.
-- Decline the report if it is determined not to be a security issue.
-
-We appreciate your assistance in helping to keep our project secure. Please do not disclose the vulnerability publicly until we have had a chance to review and address it.
+Include the affected commit or image, potential impact, and reproduction steps using synthetic data once a private channel is established. Do not post vulnerabilities, credentials, personal information, or database exports in public issues or pull requests. Coordinate public disclosure with maintainers while a fix is assessed.
